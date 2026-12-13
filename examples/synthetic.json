@@ -1,0 +1,21 @@
+{
+  "record": {
+    "protocol": "SAI/0.1",
+    "id": "demo:fiction:1",
+    "classification": "FICTION",
+    "claim": "A fictional city floats above the clouds.",
+    "evidence": []
+  },
+  "registry": {
+    "demo:fiction:1": {
+      "digest": "a00fbda4f632000423c4b61e5a52cdcad1696c57d89ab560d5ece8b60bc8d9cb",
+      "status": "APPROVED",
+      "expires": "2027-12-31",
+      "scopes": [
+        "education"
+      ],
+      "audience": "ALL",
+      "verification": "UNVERIFIED"
+    }
+  }
+}
