@@ -1,7 +1,7 @@
 # SourceAI
 NC Pilot For Mandated AI Sourcing Prototype
 
-# Source AI (SAI/0.1)
+# Source AI (SAI/0.2)
 Independent North Carolina-oriented research prototype. Not government approved, not legal advice, not a production safety system. `.sai` is a proposed namespace, not an assertion of DNS delegation.
 
 SAI distinguishes factual claims, fiction, hypotheses, opinions and unknowns. A label is not evidence; a hash is not a signature or proof of truth. ReLiC principles inform the design; this repository does not claim a live ReLiC integration or canon amendment.
@@ -19,3 +19,6 @@ Signed credentials and revocation, trusted age assurance, jurisdiction-specific 
 
 ## Proposed policy
 Public source certification is scoped, challengeable, versioned, and independent of viewpoint. Preserve legitimate political/religious education and emergency safety resources. No automatic liability from a model response. All applicable legal requirements must be considered, including exceptions, preemption, and constitutional rights. No private communication or recipient details are included.
+
+## 0.2 publisher and certification lifecycle
+See [CERTIFICATION.md](CERTIFICATION.md). The in-memory registry requires two independent scope-qualified reviewers, records revisions and reviews, blocks pending/revoked/appealed records, and retains prior versions. It is an operator-only demonstration with synthetic identities; no real credentials or durable audit storage. The 0.1 record format is retained for compatibility. Local test suite: 27 tests.
